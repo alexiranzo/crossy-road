@@ -255,6 +255,14 @@ canvas {
 .character-choice.selected { background: #a7ec5b; box-shadow: 4px 5px #17231d, inset 0 5px #dafa9c, inset 0 -7px #78c436; }
 .character-choice .emoji { display: block; margin-bottom: 6px; font-size: 38px; line-height: 1.15; }
 
+@media (min-width: 480px) {
+  .character-grid { grid-template-columns: repeat(4, 1fr); }
+}
+
+@media (max-height: 460px) {
+  .character-panel { overflow-y: auto; place-items: start center; }
+}
+
 .game-over-card { text-align: center; }
 .game-over-card strong { display: block; font-size: 56px; line-height: 1; }
 .game-over-card p { margin: 14px 0 23px; font-size: 23px; line-height: 1.1; }
